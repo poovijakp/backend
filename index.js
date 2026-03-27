@@ -37,11 +37,10 @@ app.post("/product",async(req,res)=>{
     res.json({msg:"data posted",data})
 })
 
-app.get("/list",async(req,res)=>{
-      console.log("backend");
+app.get("/list", async (req, res) => {
     let data = await product.find()
     res.json({msg:"data saved",data})
-})
+});
 app.get("/gets",async(req,res)=>{
       console.log("backend");
     let data = await product.find()
